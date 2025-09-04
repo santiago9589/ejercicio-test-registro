@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+
+# Archivos de logs
+*.log
+logs/
+
+# Entornos y configuraciones locales
+.env
+*.local
+
+# Compilados
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.class
+
+# Archivos temporales
+*.tmp
+*.swp
+*.swo
